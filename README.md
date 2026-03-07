@@ -97,4 +97,4 @@ All datasets and analysis scripts are publicly available in this repository.
 
 ## License
 
-This repository is distributed under the MIT License.
+This repository is distributed under GNU GENERAL PUBLIC LICENSE.
